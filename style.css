@@ -2005,7 +2005,34 @@ a[data-contact-link]:hover {
   grid-template-columns: minmax(0, 1fr);
 }
 #thanks-modal [data-floral-mark] {
-  width: min(300px, 75%);
+  position: relative;
+  inset: auto;
+  width: min(220px, 65%);
+  height: auto;
+  aspect-ratio: 1;
+  justify-self: center;
+}
+#thanks-modal .eyebrow {
+  grid-area: auto;
+  margin: 0;
+}
+#thanks-modal [data-floral-mark] img:first-child {
+  animation: none;
+}
+@media (max-width: 680px) {
+  #thanks-modal .modal__body {
+    padding: 20px;
+    gap: 14px;
+  }
+  #thanks-modal [data-floral-mark] {
+    width: min(150px, 55%);
+  }
+  #thanks-modal .section-title {
+    font-size: clamp(32px, 9vw, 42px);
+  }
+  #thanks-modal .button {
+    margin-top: 8px;
+  }
 }
 #thanks-modal .button {
   width: min(100%, 320px);
